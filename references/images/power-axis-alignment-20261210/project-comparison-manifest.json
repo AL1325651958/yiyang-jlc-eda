@@ -1,0 +1,36 @@
+[
+  {
+    "case": "A3-R86-power-axis",
+    "page": "A3",
+    "region_px": [
+      2500,
+      450,
+      3573,
+      1100
+    ],
+    "image": "comparisons/A3-R86-power-axis.png",
+    "sha256": "5f202bd4e565aee1f3e46db46271a9622e8f89d037dbe017f55fb752a819ef8f",
+    "source_before_sha256": "7e69d76f2573a3cf46f86506531df03cf50eb91b931366104db4c3227cf97173",
+    "source_after_sha256": "738470cf183310eae150716e9a016146023bd5a6a085b79989c7c0c2b84cc4f3",
+    "render_before": "A3-before-native-white.png",
+    "render_after": "A3-after-native-white.png",
+    "note": "修改前R86下端经横向线路接入远处公共GND；修改后移至本地并与竖直电阻轴线同轴。网络GND、器件值和BOM不变。"
+  },
+  {
+    "case": "A3-U64-GND-clearance",
+    "page": "A3",
+    "region_px": [
+      2450,
+      800,
+      3300,
+      1450
+    ],
+    "image": "comparisons/A3-U64-GND-clearance.png",
+    "sha256": "77bf3c888f25c90f6fe77311a82dd2ca3381547a32e18c7df94bd52557af65cb",
+    "source_before_sha256": "7e69d76f2573a3cf46f86506531df03cf50eb91b931366104db4c3227cf97173",
+    "source_after_sha256": "738470cf183310eae150716e9a016146023bd5a6a085b79989c7c0c2b84cc4f3",
+    "render_before": "A3-before-native-white.png",
+    "render_after": "A3-after-native-white.png",
+    "note": "U64左侧GND移动至留白侧避开VOUT线段，U64.1 GND连接保留。"
+  }
+]

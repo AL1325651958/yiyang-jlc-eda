@@ -1,0 +1,24 @@
+[
+  {
+    "file": "A3-boost-main-power.png",
+    "sha256": "8d9a54422ea22c4c5651b35f150838bf4ea0339ffef37bade1d509ff414a18e0",
+    "origin": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\A3-boost-main-power.png",
+    "manifest": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\manifest.json"
+  },
+  {
+    "file": "A3-charger-load.png",
+    "sha256": "4952b2518f8dd06bcfc113cf15fba6eff8e15768d616b7ee3fd89f3aa21624fc",
+    "origin": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\A3-charger-load.png",
+    "manifest": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\manifest.json"
+  },
+  {
+    "file": "B1-display-keys.png",
+    "sha256": "d849a1c95085bdf7d675b304b9c5c2a934231e8735d86c3105cf0c2eb575a06c",
+    "origin": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\B1-display-keys.png",
+    "manifest": "F:\\Code\\EDA_AI\\LogicAnalyzer\\distributed-power-2026-12-10\\evidence-local\\comparisons\\manifest.json"
+  },
+  {
+    "file": "path-audit.json",
+    "sha256": "d4fdb38f6718fe9b4a3241c8d27ccdc602413dbecf830d785d28f081231ae8b6"
+  }
+]
