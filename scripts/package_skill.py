@@ -22,7 +22,10 @@ def main():
     sources = [root / f for f in (
         "SKILL.md", "README.md", "THIRD_PARTY_NOTICES.md", "package.json", "package-lock.json", ".gitignore", ".gitattributes",
     )]
-    sources += sorted((root / "references").rglob("*.md"))
+    sources += sorted(
+        p for p in (root / "references").rglob("*")
+        if p.is_file() and p.suffix.lower() in {".md", ".png", ".json"}
+    )
     sources += sorted(p for p in (root / "scripts").iterdir() if p.suffix in {".py", ".mjs"})
     if any(not p.is_file() for p in sources):
         raise ValueError("Required packaging input is missing")

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-09",
+  "captured_at_utc": "2026-12-09T08:34:15.414Z",
+  "source": "actual EasyEDA CLI captures and retained historical renders",
+  "whole_project_released": false,
+  "whole_project_check_complete": false,
+  "image_transformations": "White alpha composition; identical pixel-coordinate crop per pair; labels only in external panel headers; no circuit retouching or synthesized graphics.",
+  "viewport": {
+    "api_region": {
+      "minX": 0,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 825
+    },
+    "full_png_px": [
+      2340,
+      1650
+    ],
+    "crop_coordinate_system": "PNG pixels; origin upper-left"
+  },
+  "capture_checks": {
+    "A2": {
+      "source_delta_types": [
+        "DOCHEAD"
+      ],
+      "non_dochead_bytes_equal": true,
+      "erc": [],
+      "note": "Only DOCHEAD client/time/version metadata differ; all other bytes equal. Read-only capture, not a new save or release audit."
+    },
+    "A3": {
+      "source_delta_types": [
+        "DOCHEAD"
+      ],
+      "non_dochead_bytes_equal": true,
+      "erc": [],
+      "note": "Only DOCHEAD client/time/version metadata differ; all other bytes equal. Read-only capture, not a new save or release audit."
+    },
+    "B1": {
+      "source_delta_types": [
+        "DOCHEAD"
+      ],
+      "non_dochead_bytes_equal": true,
+      "erc": [],
+      "note": "Only DOCHEAD client/time/version metadata differ; all other bytes equal. Read-only capture, not a new save or release audit."
+    }
+  },
+  "cases": [
+    {
+      "id": "A2-J4",
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "status": "stage-comparison; whole-project-unreleased",
+      "before": "references/images/comparison-2026-12-09/A2-J4-before.png",
+      "after": "references/images/comparison-2026-12-09/A2-J4-after.png",
+      "comparison": "references/images/comparison-2026-12-09/A2-J4-comparison.png",
+      "before_crop_px": [
+        1690,
+        720,
+        2300,
+        1160
+      ],
+      "after_crop_px": [
+        1690,
+        720,
+        2300,
+        1160
+      ],
+      "before_full": "references/images/comparison-2026-12-09/A2-before-full.png",
+      "after_full": "references/images/comparison-2026-12-09/A2-after-full.png",
+      "before_exact_source_pair_verified": true,
+      "provenance": {
+        "before": "snapshot.json / pages.A2; A2-before.source/png",
+        "after": "archive-comparison-capture.json / pages.A2; A2-archive-after.source/png",
+        "changes": "Left ground group physically consolidated; ground flags and labels moved away from DISP_CS_N and KEY2_N; other A2 modules not accepted."
+      }
+    },
+    {
+      "id": "B1-J101",
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "status": "stage-comparison; whole-project-unreleased",
+      "before": "references/images/comparison-2026-12-09/B1-J101-before.png",
+      "after": "references/images/comparison-2026-12-09/B1-J101-after.png",
+      "comparison": "references/images/comparison-2026-12-09/B1-J101-comparison.png",
+      "before_crop_px": [
+        1810,
+        140,
+        2310,
+        750
+      ],
+      "after_crop_px": [
+        1810,
+        140,
+        2310,
+        750
+      ],
+      "before_full": "references/images/comparison-2026-12-09/B1-before-full.png",
+      "after_full": "references/images/comparison-2026-12-09/B1-after-full.png",
+      "before_exact_source_pair_verified": true,
+      "provenance": {
+        "before": "snapshot.json / pages.B1; B1-before.source/png",
+        "after": "archive-comparison-capture.json / pages.B1; B1-archive-after.source/png",
+        "changes": "Ground branches consolidated; signal/flag collisions separated; C102 and 3V3 return repositioned. R103-R106 earlier fix preserved."
+      }
+    },
+    {
+      "id": "A3-labels",
+      "rules": [
+        "SCH-02",
+        "VIS-01"
+      ],
+      "status": "stage-comparison; whole-project-unreleased",
+      "before": "references/images/comparison-2026-12-09/A3-labels-before.png",
+      "after": "references/images/comparison-2026-12-09/A3-labels-after.png",
+      "comparison": "references/images/comparison-2026-12-09/A3-labels-comparison.png",
+      "before_crop_px": [
+        1180,
+        50,
+        2310,
+        905
+      ],
+      "after_crop_px": [
+        1180,
+        50,
+        2310,
+        905
+      ],
+      "before_full": "references/images/comparison-2026-12-09/A3-duplicate-labels-before-full.png",
+      "after_full": "references/images/comparison-2026-12-09/A3-after-full.png",
+      "before_exact_source_pair_verified": false,
+      "provenance": {
+        "before": "Retained real A3-power-check.png; associated stage source A3-live-v3.source and power-connect.json, exact image/source pairing unverified.",
+        "after": "archive-comparison-capture.json / pages.A3; A3-archive-after.source/png",
+        "changes": "Duplicate NET attributes removed and visible labels repositioned; ground orientations repaired. Whole page and electrical budgets remain unaccepted."
+      }
+    },
+    {
+      "id": "B1-R103-R106",
+      "rules": [
+        "SCH-03",
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "status": "stage-comparison; whole-project-unreleased",
+      "before": "references/images/comparison-2026-12-09/B1-R103-R106-before.png",
+      "after": "references/images/comparison-2026-12-09/B1-R103-R106-after.png",
+      "comparison": "references/images/comparison-2026-12-09/B1-R103-R106-comparison.png",
+      "before_crop_px": [
+        0,
+        90,
+        1275,
+        1775
+      ],
+      "after_crop_px": [
+        0,
+        90,
+        1275,
+        1775
+      ],
+      "before_full": "references/images/r103-r106-before.png",
+      "after_full": "references/images/r103-r106-after.png",
+      "before_exact_source_pair_verified": true,
+      "provenance": {
+        "before": "placement-detour-counterexample.md/json; earlier retained actual before image",
+        "after": "placement-detour-counterexample.md/json; earlier retained actual after image",
+        "changes": "Historical local resistor placement repair, not the newly captured full B1 page. Preserve original acceptance boundary."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "references/images/comparison-2026-12-09/A2-after-full.png",
+      "sha256": "b81c935d48950c78ad52ccc4d02d187a1efd0939afdcd40f2f642d212e89375d",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A2-before-full.png",
+      "sha256": "f0ee58d0df109f8bb03fb3e17dc1bb9f4dfb3cb7164b022114fff05a046022cb",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A2-J4-after.png",
+      "sha256": "a3c46990c3ed2c70fb813a91ddf60560e9c459105f82176bb618adbb4aabb218",
+      "size_px": [
+        610,
+        440
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A2-J4-before.png",
+      "sha256": "3275234265d35db046545eb36d484af194369fbb8b23d23cf686e4594da04df8",
+      "size_px": [
+        610,
+        440
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A2-J4-comparison.png",
+      "sha256": "e5b927e55940c4d9ce9a68a46113c2e14c7a06823e6a8048f47f0e24cb8caeb9",
+      "size_px": [
+        1256,
+        550
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A3-after-full.png",
+      "sha256": "900351852922ea9ebc5c611bb03ed7045db0b9906eb33e18c6ae0806bbdfe1bd",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A3-duplicate-labels-before-full.png",
+      "sha256": "e4d5477f8b2a06cebce29d81b3a3ed67f2f4459dd870fe482eac4047599698d3",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A3-labels-after.png",
+      "sha256": "45a383ff1a7a676fcf0a961433e4b59b728a8f913efa9c1f55c1cbe83a39f762",
+      "size_px": [
+        1130,
+        855
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A3-labels-before.png",
+      "sha256": "503d3e90b92864eb5c229f01dd1de9d26321f414320d13f6fa2f3abdf63f4089",
+      "size_px": [
+        1130,
+        855
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/A3-labels-comparison.png",
+      "sha256": "65348aca5646a6b95799ce506fcb28935a377c0965bc82df74e670a6315f8cb1",
+      "size_px": [
+        2296,
+        965
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-after-full.png",
+      "sha256": "376a1d46f03e799ae05e2f99549e9c49ffc5cb789490c35c5d3c88f30f88bd47",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-before-full.png",
+      "sha256": "a56f0e36fa442a9f613d208fa4635768d1ed013c1cb5cf474f87e66fccf9f0b1",
+      "size_px": [
+        2340,
+        1650
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-J101-after.png",
+      "sha256": "facd7d4afe07afb35d6b4265732e98d438837f224fd4fac119d9ae6003e25803",
+      "size_px": [
+        500,
+        610
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-J101-before.png",
+      "sha256": "8359850dda147e2deaf130ca9727d3aa6deb8b7b7b115d9a05f4a82cb2a20b2f",
+      "size_px": [
+        500,
+        610
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-J101-comparison.png",
+      "sha256": "e4a045afc2ed405a928c5707d3d31ae818d62eb3726794786eedc2648249eb68",
+      "size_px": [
+        1036,
+        720
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-R103-R106-after.png",
+      "sha256": "bbc351b08c6ecc890eb70a9362e5066368049375ea23b44f23497114499b5b4f",
+      "size_px": [
+        1275,
+        1685
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-R103-R106-before.png",
+      "sha256": "f4f1df106f0c87eda13b9b7bec3ded5151a71caebedb47976d347705689720d7",
+      "size_px": [
+        1275,
+        1685
+      ]
+    },
+    {
+      "path": "references/images/comparison-2026-12-09/B1-R103-R106-comparison.png",
+      "sha256": "297de998292fff07c6bebb4a9a621978523a610c38825f6dc3699ea098aff733",
+      "size_px": [
+        2586,
+        1795
+      ]
+    },
+    {
+      "path": "references/images/r103-r106-before.png",
+      "sha256": "7701ee13f9190745040b9d164bd965d0e1e24a260d59828ae95a592499c5be33"
+    },
+    {
+      "path": "references/images/r103-r106-after.png",
+      "sha256": "e58e13a85d7ceb8b8a79f3caf78e9b2fab0e7dd2131295e322343df36f9b2545"
+    },
+    {
+      "path": "references/placement-detour-counterexample.json",
+      "sha256": "265b40b159feec1a309f48a6c585cc09236d4dff63bd0d994ca9d6fd2a90407b"
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/archive-comparison-capture.js",
+      "sha256": "84ac3f052c914bf93a66d6c8a2e4969954504335a45f7e4c0512623b30421428",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/archive-comparison-capture.json",
+      "sha256": "435f59327ff7fbf0783f564912ca3cef894e6ad853f48c1be9a3b156e07e61a0",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/snapshot.json",
+      "sha256": "a9cb97710de2b303fb79f74550a4d31cdc198d1b6522b9a78aefdb6e63b3895a",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/audit-work.json",
+      "sha256": "ed912655ce2d2d85914f7452eccf1248c093859af43cc6c18fbc11c73c826636",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A2-before.source",
+      "sha256": "36f943e5774c1c6819465ac180ac7800b5416e3c4f40c3982c496973bed7c2c6",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/B1-before.source",
+      "sha256": "3aa4e3813f0b992a3e81ead95207134e8a2fbbf2f87fd214e59ddcf5b0eb6c9a",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A2-archive-after.source",
+      "sha256": "f4a2c783365d5d118d3ec6947700efab10ca508406d5aaac27b80f59d8cef467",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/B1-archive-after.source",
+      "sha256": "1c942fea85a6db72c0e62caad39260de2b370f3a4ac247582434e8948801ea3c",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A3-archive-after.source",
+      "sha256": "8601c123387b6898b2c56c6c39643ef3abc85bc5e18f0462d00983d6ab13c25b",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A2-before.png",
+      "sha256": "f0ee58d0df109f8bb03fb3e17dc1bb9f4dfb3cb7164b022114fff05a046022cb",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/B1-before.png",
+      "sha256": "a56f0e36fa442a9f613d208fa4635768d1ed013c1cb5cf474f87e66fccf9f0b1",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A3-power-check.png",
+      "sha256": "e4d5477f8b2a06cebce29d81b3a3ed67f2f4459dd870fe482eac4047599698d3",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A3-live-v3.source",
+      "sha256": "f5adc5fd156d8f075cefa7df20f4c17a33c163402c1e2ac811df8078352e557b",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A2-archive-after.png",
+      "sha256": "b81c935d48950c78ad52ccc4d02d187a1efd0939afdcd40f2f642d212e89375d",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/B1-archive-after.png",
+      "sha256": "376a1d46f03e799ae05e2f99549e9c49ffc5cb789490c35c5d3c88f30f88bd47",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/A3-archive-after.png",
+      "sha256": "900351852922ea9ebc5c611bb03ed7045db0b9906eb33e18c6ae0806bbdfe1bd",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/power-connect.json",
+      "sha256": "bd03a5c7bf5e4b5b7380bbfc51c79472eb8540488439b879a566600cbaac917c",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/polish-A3.json",
+      "sha256": "e333b8b4e70a4cab0950da9e814757dbf284bb1556697bf2337fe39064873b13",
+      "availability": "workspace-only; not embedded in portable skill"
+    },
+    {
+      "path": "F:/Code/EDA_AI/LogicAnalyzer/schematic-completion-2026-12-09/nc-independent-check.json",
+      "sha256": "55b628513c11d9902dde293993e3809dd4a1d147bfeb0626fe4b3be33caae509",
+      "availability": "workspace-only; not embedded in portable skill"
+    }
+  ],
+  "associated_a3_source_metrics": {
+    "before": {
+      "file": "A3-live-v3.source",
+      "net_attributes": 124,
+      "parents_with_multiple_net_attributes": 15
+    },
+    "after": {
+      "file": "A3-archive-after.source",
+      "net_attributes": 56,
+      "parents_with_multiple_net_attributes": 0
+    },
+    "limitation": "Counts describe associated source stages, not proof of exact before image/source pairing, connectivity, absence of glyph collision, or acceptance."
+  }
+}

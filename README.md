@@ -1,11 +1,12 @@
 # yiyang-jlc-eda
 
-Yiyang 的嘉立创 EDA 专业版 Skill：将原理图和 PCB 绘制规范，与 API 网关连接、图元编辑、检查及工程导出方式放在同一个技能包中。
+Yiyang 的嘉立创 EDA 专业版 Skill：将原理图和 PCB 绘制规范，与内置 CLI 接入、备用 API 网关、图元编辑、检查及工程导出方式放在同一个技能包中。
 
 ## 包含内容
 
 - [设计规范与入口](SKILL.md)：选型确认、A4 模块原理图、Net 标签、专用电源符号、紧凑标注、器件对齐、逐脚丝印及手工走线要求。
-- [连接与重连](references/connection.md)：探测本地桥接服务、识别 EDA 窗口、核对工程和活动文档，以及错误处理。
+- [CLI 操作](references/cli.md)：默认入口，发现会话、核对工程和文档、通过 invoke 执行及独立回读验证。
+- [备用连接与重连](references/connection.md)：探测本地桥接服务、识别 EDA 窗口、核对工程和活动文档，以及错误处理。
 - [实际操作流程](references/operations.md)：器件库、符号与封装、原理图导入 PCB、布局和板框、手工布线、铺铜、DRC、网络一致性及原生工程导出。
 - [API 速查](references/api-usage.md)：常用签名、单位、枚举和异步图元修改方式；接口快照基于 `easyeda-api` 1.1.36，按需核对当前官方文档。
 - `scripts/eda_bridge.py`：Python 标准库客户端，执行前核对工程和文档 UUID，多窗口时要求明确目标。
@@ -19,17 +20,11 @@ Yiyang 的嘉立创 EDA 专业版 Skill：将原理图和 PCB 绘制规范，与
 
 在对话中使用 `$yiyang-jlc-eda`，或明确要求按该 Skill 连接嘉立创 EDA、绘制或修改工程。开始时读取 `SKILL.md`，按任务查阅关联说明。
 
-实际 EDA 操作需要嘉立创 EDA 专业版客户端已打开、API 网关扩展已加载。桥接服务需要 Node.js 18+，Python 客户端需要 Python 3.8+；尚无本地桥接时，在 Skill 根目录安装依赖并按 [连接说明](references/connection.md) 后台启动服务。通常先运行：
+实际 EDA 操作默认使用专业版桌面客户端内置的 `lceda-pro`（国内版）或 `easyeda-pro`（国际版）CLI。先查本机帮助、运行诊断并列出会话，再按 [CLI 操作](references/cli.md) 核对目标工程和活动文档。通过 `invoke --session <本次会话ID> --code-file <脚本>` 执行 eda API；CLI 仍调用 eda API。
 
-```powershell
-python scripts/eda_bridge.py discover
-python scripts/eda_bridge.py windows
-python scripts/eda_bridge.py probe --window-id <当前连接的EDA窗口ID>
-```
+CLI 不可用且任务允许替代时，才使用 [备用 API 网关](references/connection.md)。备用桥接需要 API 网关扩展、Node.js 18+ 和 Python 3.8+；窗口与工程标识从本次探测取得。网关结果不能算作 CLI 验证。
 
-上述示例的窗口 ID 由 `windows` 返回，不能照抄旧工程。桥接已经运行时复用现有服务，无需再次启动。
-
-本仓库交付可复用 Skill，不包含某块板的工程、会话快照、账号信息或固定窗口/工程 ID。
+本仓库交付可复用 Skill，包含真实案例截图及验收摘要，其中的历史对象标识仅用于定位案例，不作为当前操作目标；不包含完整板卡工程、账号信息或运行日志。
 
 ## 更新打包
 
@@ -37,4 +32,4 @@ python scripts/eda_bridge.py probe --window-id <当前连接的EDA窗口ID>
 python scripts/package_skill.py --output dist/yiyang-jlc-eda.skill
 ```
 
-打包脚本仅收录 Skill、说明、运行依赖清单及脚本，不收录 `.git`、`node_modules`、日志、会话快照或旧技能包。修改后应校验技能入口和引用，运行受影响脚本的实际检查，再重新打包。
+打包脚本仅收录 Skill、说明、引用的 PNG/JSON 证据、运行依赖清单及脚本，不收录 `.git`、`node_modules`、日志、会话快照或旧技能包。修改后应校验技能入口和引用，运行受影响脚本的实际检查，再重新打包。

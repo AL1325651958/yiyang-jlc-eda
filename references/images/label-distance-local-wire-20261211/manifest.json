@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11 Asia/Shanghai",
+  "scope": "schematic visual change evidence, not PCB release",
+  "files": {
+    "A1-boot-debug-comparison.png": {
+      "sha256": "66f7f00d54496bc5bb3d0514f64789bb9d393176656a6d57eb9537d40582f31d",
+      "bytes": 48519
+    },
+    "A1-decoupling-start-comparison.png": {
+      "sha256": "d50e208ec66e80f580f15f42e3b7c81e4e26204ba4847c3aedd03cb819598014",
+      "bytes": 39102
+    },
+    "A1-main-lower-comparison.png": {
+      "sha256": "6e004d24cdf54b75dfa62b62c760c39c43262970b32faa8934a8be378396a325",
+      "bytes": 203294
+    },
+    "A1-main-upper-comparison.png": {
+      "sha256": "df39ba1b7387811b863be2d185ad636adefa69e6db3d52517380889284a51eda",
+      "bytes": 231729
+    },
+    "A1-vcap-comparison.png": {
+      "sha256": "72018d66bfa24aaee6b13394e6d915fe40b74778f635ebdd84a50f398cad9cde",
+      "bytes": 27332
+    },
+    "A2-board-comparison.png": {
+      "sha256": "851b12b7cf28fc5a0d7f8792cae1353ce923f22aa087cea3033f7e0d715e05e1",
+      "bytes": 89660
+    },
+    "A2-ram-comparison.png": {
+      "sha256": "e9cc6566196c1734096a5f6421c8ccd216d5e4e04e89b75bea151ad3b3c6020c",
+      "bytes": 70320
+    },
+    "A2-usb-comparison.png": {
+      "sha256": "e6b47a72852472f52c99d28b326b5f4f994732c867ec5f7e63a115e8dc2fd6e8",
+      "bytes": 92911
+    },
+    "A2-usb-start-comparison.png": {
+      "sha256": "1c600488cab14e5ab98d2c4aa70f9e654e80d8d9fc2e014548c93dce2c673e37",
+      "bytes": 91969
+    },
+    "A3-load-path-comparison.png": {
+      "sha256": "cd9f1538adc29ac3dc5575ccca347496c4825e31b01d930caff8f9312d1db84a",
+      "bytes": 39127
+    },
+    "A3-main-ldo-comparison.png": {
+      "sha256": "43d68d2963818c69e73745f00e1eda50575b2f2568ffba8d0a3f1959b4990298",
+      "bytes": 60049
+    },
+    "B1-keys-board-comparison.png": {
+      "sha256": "c3b8fcf7b2d08ae005daf1b73bdd661b143eafe53799c95a0c8f25c4f74b3963",
+      "bytes": 154779
+    },
+    "B1-keys-board-start-comparison.png": {
+      "sha256": "04ba21d8478e7ed22ffceb9d87148d64caa31379f2ca0afd92b9a96dc69d4937",
+      "bytes": 164309
+    },
+    "B1-lcd-ldo-comparison.png": {
+      "sha256": "6ad524d4c124e4c73ee186e7402979bd58aa00efdf1c3c297cb46b3291d37d16",
+      "bytes": 61673
+    },
+    "distance-change-log.json": {
+      "sha256": "20f093cf713ed06def9f91394c6360dbb94c4194e3baa590319d2255334d8039",
+      "bytes": 5941
+    },
+    "distance-rule-screening.json": {
+      "sha256": "a2141851d29f0f0374b909a3fc2783ca02ec99bf669d2e2187570e611ac69dc8",
+      "bytes": 251650
+    },
+    "final-audit-report.md": {
+      "sha256": "ee3a6d76a2f8591b4a010a5bca1dfaca720618de492aa92981cf8c87a2bf3eb9",
+      "bytes": 8151
+    },
+    "final-audit.json": {
+      "sha256": "9744cb711c66210743f0454991b15c6aa21d1cf795b8024833dd5d83e3ffd7d0",
+      "bytes": 2235
+    },
+    "symbol-screening.json": {
+      "sha256": "091dceaa168685dbdcf295f7f3f220806955e149029b656b09c5dbe40b886643",
+      "bytes": 1465
+    },
+    "titleblock-screening.json": {
+      "sha256": "c02ed15dd1b05d2e820414b0bb8408424bae2940e141200c10f9238ab2e14525",
+      "bytes": 8393
+    }
+  }
+}

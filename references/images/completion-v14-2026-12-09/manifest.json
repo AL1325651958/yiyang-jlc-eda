@@ -1,0 +1,446 @@
+{
+  "version": "v14",
+  "date": "2026-12-09 Asia/Shanghai",
+  "released": false,
+  "full_pages": {
+    "A1": {
+      "before": {
+        "raw": "A1-before-raw.png",
+        "white": "A1-before-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\A1-finish-before.source",
+        "source_sha256": "78afa50d17e78ac0482abd81a2a866654c7a836c029d06911f83a52712728adf",
+        "exact_source_binding": false
+      },
+      "after": {
+        "raw": "A1-after-raw.png",
+        "white": "A1-after-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\evidence-v14\\A1.source",
+        "source_sha256": "dac42ff5c74f9707cc614c5ec085ee55ce97fc4a6a7be22a0d106dc20c9eb01f",
+        "exact_source_binding": true
+      }
+    },
+    "A2": {
+      "before": {
+        "raw": "A2-before-raw.png",
+        "white": "A2-before-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\A2-finish-before.source",
+        "source_sha256": "ccd59466bd74eeb834d11f07bbccc55415732c71753df1dae0239e6361030b05",
+        "exact_source_binding": false
+      },
+      "after": {
+        "raw": "A2-after-raw.png",
+        "white": "A2-after-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\evidence-v14\\A2.source",
+        "source_sha256": "9e73aad80d394b0e4ebd64cd44eec9ade17f198ac08fd5ccdcb9225c6d8df184",
+        "exact_source_binding": true
+      }
+    },
+    "A3": {
+      "before": {
+        "raw": "A3-before-raw.png",
+        "white": "A3-before-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\A3-finish-before.source",
+        "source_sha256": "d6d87b0b965c99f82f6b11e51237a0549f49907aac5bdb9a788df481871d3fae",
+        "exact_source_binding": false
+      },
+      "after": {
+        "raw": "A3-after-raw.png",
+        "white": "A3-after-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\evidence-v14\\A3.source",
+        "source_sha256": "58987a10c99285b7c281aa94ed66280922c0682752b867b7e51b49be7c3d632a",
+        "exact_source_binding": true
+      }
+    },
+    "A4": {
+      "before": {
+        "raw": "A4-before-raw.png",
+        "white": "A4-before-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\A4-finish-before.source",
+        "source_sha256": "6e76b7855bc5ae3fd8b19dd01d4dbc9523697a33662160d821734c125c97aeb1",
+        "exact_source_binding": false
+      },
+      "after": {
+        "raw": "A4-after-raw.png",
+        "white": "A4-after-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\evidence-v14\\A4.source",
+        "source_sha256": "dc57aace5763e97e2e37f716c9a56522ee25137259ba05e0644fbbff1f2d49df",
+        "exact_source_binding": true
+      }
+    },
+    "B1": {
+      "before": {
+        "raw": "B1-before-raw.png",
+        "white": "B1-before-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\B1-finish-before.source",
+        "source_sha256": "0b28979b16d66e278724f9b6012b4e35e76a2a742ca615f7c1cb544223fe66f0",
+        "exact_source_binding": false
+      },
+      "after": {
+        "raw": "B1-after-raw.png",
+        "white": "B1-after-full.png",
+        "source": "F:\\Code\\EDA_AI\\LogicAnalyzer\\schematic-completion-2026-12-09\\evidence-v14\\B1.source",
+        "source_sha256": "3fe02f5f1c56407bc49d4c88a54998bf1dd2f8ac42e073fd1823101104e85451",
+        "exact_source_binding": true
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "A1-local-supply",
+      "page": "A1",
+      "api_crop": [
+        25,
+        235,
+        1145,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "comparison": "A1-local-supply-comparison.png",
+      "note": "主控模拟外围和去耦实连；VCAP避开轮廓；五个3V3供电脚专用符号全局引接，非物理共线。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "A2-probe",
+      "page": "A2",
+      "api_crop": [
+        25,
+        510,
+        1145,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "comparison": "A2-probe-comparison.png",
+      "note": "J2、D1/D2及R20–27共地实连，不靠重复GND短桩。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "A2-usb-interface",
+      "page": "A2",
+      "api_crop": [
+        480,
+        120,
+        1145,
+        510
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "comparison": "A2-usb-interface-comparison.png",
+      "note": "USB标签与J4电源符号分离；同组电源地实连。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "A3-power",
+      "page": "A3",
+      "api_crop": [
+        600,
+        368,
+        1145,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "SCH-03",
+        "VIS-01"
+      ],
+      "comparison": "A3-power-comparison.png",
+      "note": "SYS_EN从SW61连接端出线，不穿开关主体；电感标题和标注留白。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "A3-charger",
+      "page": "A3",
+      "api_crop": [
+        25,
+        368,
+        600,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "VIS-01"
+      ],
+      "comparison": "A3-charger-comparison.png",
+      "note": "TP4056外围与负载分流的VBUS、PACK_P实线合并。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "B1-lcd",
+      "page": "B1",
+      "api_crop": [
+        25,
+        420,
+        650,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-02",
+        "VIS-01"
+      ],
+      "comparison": "B1-lcd-comparison.png",
+      "note": "LCD_CS_N紧邻自身连续线；R124.2/R129.1/J102.12同组；LEDA/LEDK标注分离。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    },
+    {
+      "id": "B1-keys",
+      "page": "B1",
+      "api_crop": [
+        650,
+        420,
+        1145,
+        795
+      ],
+      "rules": [
+        "SCH-01",
+        "SCH-03",
+        "VIS-01"
+      ],
+      "comparison": "B1-keys-comparison.png",
+      "note": "四电阻横排、短直连按键；KEY1–4到J101实线，不以局部短桩替代。",
+      "before_scale": 2,
+      "after_original_scale": 3,
+      "comparison_scale": 2
+    }
+  ],
+  "files": [
+    {
+      "name": "A1-after-full.png",
+      "bytes": 496727,
+      "sha256": "175ba69468eba4c045246bc23b2ec048f8a18c43213f285266a18deab1131171"
+    },
+    {
+      "name": "A1-after-raw.png",
+      "bytes": 644957,
+      "sha256": "e4f6cbb92c3babc1ca395ce96c71aef881625c59f0fba3f19e87c14c46081ced"
+    },
+    {
+      "name": "A1-before-full.png",
+      "bytes": 230302,
+      "sha256": "96244a87e107f88de84344345225d5d11c4a1c382581da6e1a15e75e744250cb"
+    },
+    {
+      "name": "A1-before-raw.png",
+      "bytes": 330103,
+      "sha256": "458397fa2480614648a1fe61c632baa7fb11ebcbd844e5c47a2fb64fe038aeb0"
+    },
+    {
+      "name": "A1-local-supply-after.png",
+      "bytes": 356116,
+      "sha256": "9cf5bb96327767acf8b64c862c3b71e2486ad6f0be7c0a694b7bef2fd2824200"
+    },
+    {
+      "name": "A1-local-supply-before.png",
+      "bytes": 156155,
+      "sha256": "0936e7d0e61fd8913a10ed8dabccb7b3c37fe2024422a9450de26c3b27a6887a"
+    },
+    {
+      "name": "A1-local-supply-comparison.png",
+      "bytes": 550443,
+      "sha256": "906d5623956e63455642838958d67e7980f8bb6c08f4a595551e9d7338805bff"
+    },
+    {
+      "name": "A2-after-full.png",
+      "bytes": 430965,
+      "sha256": "51cd55d6fbe5fc96ab9dad0e81c016ce6e541380d85120b8983803aab9050551"
+    },
+    {
+      "name": "A2-after-raw.png",
+      "bytes": 588658,
+      "sha256": "4eb2fcca503802e9a36ef921fcbc646263797c30b71f3d6cbb350a701fbf7372"
+    },
+    {
+      "name": "A2-before-full.png",
+      "bytes": 208900,
+      "sha256": "b81c935d48950c78ad52ccc4d02d187a1efd0939afdcd40f2f642d212e89375d"
+    },
+    {
+      "name": "A2-before-raw.png",
+      "bytes": 303975,
+      "sha256": "8c3f1bdf77d2826993b6e1096694a3b1048be2cc7cf30d16a375b25a46018f8e"
+    },
+    {
+      "name": "A2-probe-after.png",
+      "bytes": 121031,
+      "sha256": "38f58118f63426facf8051fdb1c03ac928533d2ffe828e0a6c80f38cc8d295b3"
+    },
+    {
+      "name": "A2-probe-before.png",
+      "bytes": 56017,
+      "sha256": "a5e279c7b8292ae176d98fc0ecea9bdae1f9f437e326c25f216f9285a2f90921"
+    },
+    {
+      "name": "A2-probe-comparison.png",
+      "bytes": 198154,
+      "sha256": "917d2239d5b953ac7ef899755c142ba5f54cdc66a2753148fac4b165d030fd6b"
+    },
+    {
+      "name": "A2-usb-interface-after.png",
+      "bytes": 153461,
+      "sha256": "a43410b2f130fbc866b1c6ca36e6c86e4c353d764f5d109c80d9e43e6abb2455"
+    },
+    {
+      "name": "A2-usb-interface-before.png",
+      "bytes": 65257,
+      "sha256": "97cb25fea25aab9967f617d96817d3a1b3fa67ebbaab7da218436994c8ad84e5"
+    },
+    {
+      "name": "A2-usb-interface-comparison.png",
+      "bytes": 243100,
+      "sha256": "2f9ec8d2cc96f2c89b6f7c0459619bbfafbbaa4d4f63fbf9c687833169916d35"
+    },
+    {
+      "name": "A3-after-full.png",
+      "bytes": 345626,
+      "sha256": "d8cc4a818330c7efe1d09fb45e8b3ee67c09efd439e681e2785cf499ded4338c"
+    },
+    {
+      "name": "A3-after-raw.png",
+      "bytes": 514340,
+      "sha256": "1aa60d40eb2db7928e4a0980b18ec9c77545d5023b5f7f738139b02fc98bffd2"
+    },
+    {
+      "name": "A3-before-full.png",
+      "bytes": 181198,
+      "sha256": "900351852922ea9ebc5c611bb03ed7045db0b9906eb33e18c6ae0806bbdfe1bd"
+    },
+    {
+      "name": "A3-before-raw.png",
+      "bytes": 274591,
+      "sha256": "8f752393cc012d874d2f4ac88a01beb23308cc5456e1c402238bb8d4f03c96be"
+    },
+    {
+      "name": "A3-charger-after.png",
+      "bytes": 78612,
+      "sha256": "34122abc649453de6764460f3d2885a0e3e4d15fca391d3f911f9d49bf5a56a8"
+    },
+    {
+      "name": "A3-charger-before.png",
+      "bytes": 39250,
+      "sha256": "bac5719bd465ad1b5e655f10ec4cdafcf941d2c39f1f9b8cfcfe2e2e67d4d2a9"
+    },
+    {
+      "name": "A3-charger-comparison.png",
+      "bytes": 135797,
+      "sha256": "7668a53ca19d90c2a47ddce1e2dc134f1e45178b270d18e81b267e2f74516a33"
+    },
+    {
+      "name": "A3-power-after.png",
+      "bytes": 109916,
+      "sha256": "0f46ff0a184bd937ea4a9fb813ba0ba3997640554566c9ac16f7312408abe7ec"
+    },
+    {
+      "name": "A3-power-before.png",
+      "bytes": 49590,
+      "sha256": "0f05a9db436ed32a37390652a13769537f8320c9e0b454afb00a215f087108fd"
+    },
+    {
+      "name": "A3-power-comparison.png",
+      "bytes": 179899,
+      "sha256": "c6d43909b7872274d0fce59c78791c7ad5a1c85153cc16f9d152f7df1b0d4226"
+    },
+    {
+      "name": "A4-after-full.png",
+      "bytes": 301026,
+      "sha256": "f218d053b05ae48007967e125f986d54bba5051864165468dab401432ca15650"
+    },
+    {
+      "name": "A4-after-raw.png",
+      "bytes": 466111,
+      "sha256": "61cd98dd878bf85918c9fda4a87280aba06010c4a1c2d56e10a65bce286ea3af"
+    },
+    {
+      "name": "A4-before-full.png",
+      "bytes": 164077,
+      "sha256": "ab371d1f2b10b053acb8a5d7f0005c7942a2cabd0bb830c8f072d954e26c2263"
+    },
+    {
+      "name": "A4-before-raw.png",
+      "bytes": 252188,
+      "sha256": "20b81f7908f7fd74359a07778919d400282b967f321917e1f4ae758f397e8982"
+    },
+    {
+      "name": "actual-cli-counterexamples-v14.json",
+      "bytes": 2133,
+      "sha256": "055512ebf23f6d28dc947f907dd218011e6c08994110e0e2b439e4c1b62342da"
+    },
+    {
+      "name": "B1-after-full.png",
+      "bytes": 278613,
+      "sha256": "58a955220bbf0a2eabc44aa21dd960f1515057e42b23eaef290070c27fe7a915"
+    },
+    {
+      "name": "B1-after-raw.png",
+      "bytes": 438628,
+      "sha256": "dfec1b7176973c4ea8f3e6250618255afa5e3e41744533faa55f553dbffe5c60"
+    },
+    {
+      "name": "B1-before-full.png",
+      "bytes": 175527,
+      "sha256": "376a1d46f03e799ae05e2f99549e9c49ffc5cb789490c35c5d3c88f30f88bd47"
+    },
+    {
+      "name": "B1-before-raw.png",
+      "bytes": 267485,
+      "sha256": "cdbcc0f03859fa04297ab16050095c2bd20a73eb89787939423bddd328508043"
+    },
+    {
+      "name": "B1-keys-after.png",
+      "bytes": 76952,
+      "sha256": "a70bb86463d85ef9b4100dc83acb654d24e7e8a9337fdf61817c9646b2276a61"
+    },
+    {
+      "name": "B1-keys-before.png",
+      "bytes": 51188,
+      "sha256": "bbb142abdfbf44b0aea8e2b3025b6fbb7220eb92081d08f993f911e57c2b7ce8"
+    },
+    {
+      "name": "B1-keys-comparison.png",
+      "bytes": 149065,
+      "sha256": "74f5d1a5fcff880464933415156c7d016103f538cbaf86db8599b542060749bf"
+    },
+    {
+      "name": "B1-lcd-after.png",
+      "bytes": 98653,
+      "sha256": "8e34315e0db7d47ea3b66d70fee20660eb6b6067dc5bc7bec57c1d31133df45e"
+    },
+    {
+      "name": "B1-lcd-before.png",
+      "bytes": 46218,
+      "sha256": "a8d87232c880a0a21395215f0df017ff812f2ff680ad168841566dbb02396d7f"
+    },
+    {
+      "name": "B1-lcd-comparison.png",
+      "bytes": 161839,
+      "sha256": "938b2547265cc5a4981f5d87673408d917e699c90041a7db34c8901edfe81f3b"
+    }
+  ],
+  "transformations": "Original CLI PNG bytes retained; white alpha composition; identical API-coordinate crops; after-only LANCZOS downsampling 3->2 px/unit for equal scale; external panel headers only. No circuit retouching.",
+  "source_binding": {
+    "before": "finish-start.json and finish-render-start.json are retained stage records, but no bracketing second source capture proves exact before image/source identity; unverified, not fabricated.",
+    "after": "final-read-v14 -> final-render-v14 -> delivery-confirm-v14: every non-DOCHEAD source record, complete native netlist and component/pin readback equal."
+  }
+}

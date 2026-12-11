@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-11 Asia/Shanghai",
+  "changes": [
+    {
+      "page": "A2",
+      "group": "9adb5da93e63f059",
+      "description": "RAM供电组：R31与U4/去耦分别本地引入3V3",
+      "before": 560,
+      "after": 245,
+      "unit": "schematic units; branch total drawn length, not pin-to-pin"
+    },
+    {
+      "page": "A2",
+      "group": "2d136d2afca56ae5",
+      "description": "J4左右供电分本地3V3",
+      "before": 300,
+      "after": 45,
+      "unit": "schematic units; branch total drawn length, not pin-to-pin"
+    },
+    {
+      "page": "A1",
+      "group": "bf2db7bdafaf97ce",
+      "description": "模拟供电外围移近U1",
+      "before": 400,
+      "after": 215,
+      "unit": "schematic units; branch total drawn length, not pin-to-pin"
+    },
+    {
+      "page": "A1",
+      "group": "6027119336345bc2",
+      "description": "VCAP两电容移近、保留实际导线直连",
+      "before": 750,
+      "after": 565,
+      "unit": "schematic units; branch total drawn length, not pin-to-pin"
+    },
+    {
+      "page": "B1",
+      "group": "d2a3e885708413be",
+      "description": "J101本地3V3避开GND干线",
+      "before": 50,
+      "after": 15,
+      "unit": "schematic units; branch total drawn length, not pin-to-pin"
+    },
+    {
+      "page": "B1",
+      "group": "21c35d3f9c401919",
+      "description": "按键实际连续信号组",
+      "before": 520,
+      "after": 195
+    },
+    {
+      "page": "B1",
+      "group": "92c709a603ddf1c4",
+      "description": "按键实际连续信号组",
+      "before": 580,
+      "after": 135
+    },
+    {
+      "page": "B1",
+      "group": "7796570221a66cc3",
+      "description": "按键实际连续信号组",
+      "before": 310,
+      "after": 255
+    },
+    {
+      "page": "B1",
+      "group": "d9eb2cbb55893558",
+      "description": "按键实际连续信号组",
+      "before": 390,
+      "after": 230
+    }
+  ],
+  "comparisons": [
+    {
+      "page": "A1",
+      "module": "main-upper",
+      "before": "stage-v8-before\\A1-main-upper.png",
+      "after": "final-module-crops\\A1-main-upper.png",
+      "comparison": "distance-comparisons\\A1-main-upper-comparison.png"
+    },
+    {
+      "page": "A1",
+      "module": "main-lower",
+      "before": "stage-v8-before\\A1-main-lower.png",
+      "after": "final-module-crops\\A1-main-lower.png",
+      "comparison": "distance-comparisons\\A1-main-lower-comparison.png"
+    },
+    {
+      "page": "A1",
+      "module": "vcap",
+      "before": "stage-v8-before\\A1-vcap.png",
+      "after": "final-module-crops\\A1-vcap.png",
+      "comparison": "distance-comparisons\\A1-vcap-comparison.png"
+    },
+    {
+      "page": "A1",
+      "module": "boot-debug",
+      "before": "stage-v8-before\\A1-boot-debug.png",
+      "after": "final-module-crops\\A1-boot-debug.png",
+      "comparison": "distance-comparisons\\A1-boot-debug-comparison.png"
+    },
+    {
+      "page": "A2",
+      "module": "ram",
+      "before": "stage-v8-before\\A2-ram.png",
+      "after": "final-module-crops\\A2-ram.png",
+      "comparison": "distance-comparisons\\A2-ram-comparison.png"
+    },
+    {
+      "page": "A2",
+      "module": "usb",
+      "before": "stage-v8-before\\A2-usb.png",
+      "after": "final-module-crops\\A2-usb.png",
+      "comparison": "distance-comparisons\\A2-usb-comparison.png"
+    },
+    {
+      "page": "A2",
+      "module": "board",
+      "before": "stage-v8-before\\A2-board.png",
+      "after": "final-module-crops\\A2-board.png",
+      "comparison": "distance-comparisons\\A2-board-comparison.png"
+    },
+    {
+      "page": "A3",
+      "module": "main-ldo",
+      "before": "stage-v8-before\\A3-main-ldo.png",
+      "after": "final-module-crops\\A3-main-ldo.png",
+      "comparison": "distance-comparisons\\A3-main-ldo-comparison.png"
+    },
+    {
+      "page": "A3",
+      "module": "load-path",
+      "before": "stage-v8-before\\A3-load-path.png",
+      "after": "final-module-crops\\A3-load-path.png",
+      "comparison": "distance-comparisons\\A3-load-path-comparison.png"
+    },
+    {
+      "page": "B1",
+      "module": "keys-board",
+      "before": "stage-v8-before\\B1-keys-board.png",
+      "after": "final-module-crops\\B1-keys-board.png",
+      "comparison": "distance-comparisons\\B1-keys-board-comparison.png"
+    },
+    {
+      "page": "B1",
+      "module": "lcd-ldo",
+      "before": "stage-v8-before\\B1-lcd-ldo.png",
+      "after": "final-module-crops\\B1-lcd-ldo.png",
+      "comparison": "distance-comparisons\\B1-lcd-ldo-comparison.png"
+    },
+    {
+      "page": "A1",
+      "module": "decoupling",
+      "comparison": "distance-comparisons\\A1-decoupling-start-comparison.png",
+      "before_source": "continuation-start-read.json",
+      "after_source": "continuation-final-read.json"
+    },
+    {
+      "page": "A2",
+      "module": "usb",
+      "comparison": "distance-comparisons\\A2-usb-start-comparison.png",
+      "before_source": "continuation-start-read.json",
+      "after_source": "continuation-final-read.json"
+    },
+    {
+      "page": "B1",
+      "module": "keys-board",
+      "comparison": "distance-comparisons\\B1-keys-board-start-comparison.png",
+      "before_source": "continuation-start-read.json",
+      "after_source": "continuation-final-read.json"
+    }
+  ],
+  "final_source_binding": {
+    "project": "4c93eb24225c4d2e8bac8be3b1312dd4",
+    "pages": {
+      "A1": {
+        "sourceGuard": 2441760056,
+        "erc": []
+      },
+      "A2": {
+        "sourceGuard": 2452568952,
+        "erc": []
+      },
+      "A3": {
+        "sourceGuard": 1397104695,
+        "erc": []
+      },
+      "A4": {
+        "sourceGuard": 1603232129,
+        "erc": []
+      },
+      "B1": {
+        "sourceGuard": 13549843,
+        "erc": []
+      }
+    }
+  }
+}

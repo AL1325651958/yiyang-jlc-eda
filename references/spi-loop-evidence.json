@@ -1,0 +1,1028 @@
+{
+  "path-metrics.json": {
+    "note": "实际序列化线段长度/同WIRE端点二度转角，仅用于前后描述，不是最优路径或视觉验收证明；T结点和穿越未计作二度转角。",
+    "pages": {
+      "A1": {
+        "before": {
+          "segments": 171,
+          "manhattan_length": 11275,
+          "degree2_corners": 44
+        },
+        "stage_before_bends": {
+          "segments": 157,
+          "manhattan_length": 7000,
+          "degree2_corners": 36
+        },
+        "after": {
+          "segments": 157,
+          "manhattan_length": 7000,
+          "degree2_corners": 36
+        }
+      },
+      "A2": {
+        "before": {
+          "segments": 151,
+          "manhattan_length": 8165,
+          "degree2_corners": 64
+        },
+        "stage_before_bends": {
+          "segments": 133,
+          "manhattan_length": 6605,
+          "degree2_corners": 48
+        },
+        "after": {
+          "segments": 115,
+          "manhattan_length": 6085,
+          "degree2_corners": 31
+        }
+      },
+      "A3": {
+        "before": {
+          "segments": 208,
+          "manhattan_length": 10920,
+          "degree2_corners": 81
+        },
+        "stage_before_bends": {
+          "segments": 208,
+          "manhattan_length": 10920,
+          "degree2_corners": 81
+        },
+        "after": {
+          "segments": 194,
+          "manhattan_length": 10475,
+          "degree2_corners": 67
+        }
+      },
+      "A4": {
+        "before": {
+          "segments": 135,
+          "manhattan_length": 9425,
+          "degree2_corners": 53
+        },
+        "stage_before_bends": {
+          "segments": 135,
+          "manhattan_length": 9425,
+          "degree2_corners": 53
+        },
+        "after": {
+          "segments": 131,
+          "manhattan_length": 9305,
+          "degree2_corners": 49
+        }
+      },
+      "B1": {
+        "before": {
+          "segments": 153,
+          "manhattan_length": 9635,
+          "degree2_corners": 60
+        },
+        "stage_before_bends": {
+          "segments": 115,
+          "manhattan_length": 7020,
+          "degree2_corners": 43
+        },
+        "after": {
+          "segments": 115,
+          "manhattan_length": 7020,
+          "degree2_corners": 43
+        }
+      }
+    }
+  },
+  "change-contract.json": {
+    "A1": {
+      "native_props_pins_match": true,
+      "symbol_pin_names_numbers_NC_match": true,
+      "components": 20,
+      "removed": []
+    },
+    "A2": {
+      "native_props_pins_match": true,
+      "symbol_pin_names_numbers_NC_match": true,
+      "components": 14,
+      "removed": []
+    },
+    "A3": {
+      "native_props_pins_match": true,
+      "symbol_pin_names_numbers_NC_match": true,
+      "components": 43,
+      "removed": []
+    },
+    "A4": {
+      "native_props_pins_match": true,
+      "symbol_pin_names_numbers_NC_match": true,
+      "components": 18,
+      "removed": []
+    },
+    "B1": {
+      "native_props_pins_match": true,
+      "symbol_pin_names_numbers_NC_match": true,
+      "components": 16,
+      "removed": [
+        "R120",
+        "R121",
+        "R122",
+        "R123",
+        "R124",
+        "R125",
+        "R126",
+        "R127",
+        "R128",
+        "R129"
+      ]
+    }
+  },
+  "titleblock-audit.json": {
+    "date": "2026-12-09 Asia/Shanghai",
+    "pages": {
+      "A1": {
+        "before": {
+          "component_id": "fe2423d4a61ac61b",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 34,
+            "visible full text conservative": 117,
+            "pin NC marker": 44,
+            "module/graphic": 8,
+            "wire": 171
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "4a642174b654eef0",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "06b70668a308fbe8",
+              "module/graphic"
+            ],
+            [
+              20.4999999999999,
+              "944c36c112e02f37",
+              "module/graphic"
+            ],
+            [
+              41.31907096002961,
+              "f72f03e69e5c6ae4",
+              "visible full text conservative"
+            ],
+            [
+              44.5,
+              "44509e7229eed0af",
+              "module/graphic"
+            ],
+            [
+              49.49999999999999,
+              "ad261209000005eb",
+              "wire"
+            ],
+            [
+              50.0,
+              "ad261209000005ec",
+              "wire"
+            ],
+            [
+              54.5,
+              "ad2612090000049f",
+              "wire"
+            ]
+          ]
+        },
+        "after": {
+          "component_id": "fe2423d4a61ac61b",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 34,
+            "visible full text conservative": 117,
+            "pin NC marker": 103,
+            "module/graphic": 8,
+            "wire": 157
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "4a642174b654eef0",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "06b70668a308fbe8",
+              "module/graphic"
+            ],
+            [
+              20.4999999999999,
+              "944c36c112e02f37",
+              "module/graphic"
+            ],
+            [
+              41.31907096002961,
+              "f72f03e69e5c6ae4",
+              "visible full text conservative"
+            ],
+            [
+              44.5,
+              "44509e7229eed0af",
+              "module/graphic"
+            ],
+            [
+              54.999999999999545,
+              "9c3b91e0388e2628",
+              "symbol full BBOX"
+            ],
+            [
+              59.99999999999954,
+              "5c7b14b19b8e9dbe",
+              "pin NC marker"
+            ],
+            [
+              65.0,
+              "7b8fd493a9d150d7",
+              "symbol full BBOX"
+            ]
+          ]
+        },
+        "source_binding": true,
+        "components": 20
+      },
+      "A2": {
+        "before": {
+          "component_id": "a2dbea1e3d8922a3",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 22,
+            "visible full text conservative": 81,
+            "wire": 151,
+            "pin NC marker": 3,
+            "module/graphic": 7
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "32a72199ed666a40",
+              "module/graphic"
+            ],
+            [
+              9.499999999999545,
+              "ad26120900000951",
+              "wire"
+            ],
+            [
+              9.999999999999545,
+              "ad26120900000950",
+              "wire"
+            ],
+            [
+              20.0,
+              "532a1d001ea1f28e",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "5b0b5f6038243d22",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "67a0f8ea7185a255",
+              "module/graphic"
+            ],
+            [
+              24.499999999999545,
+              "a880a1ea420ff602",
+              "symbol full BBOX"
+            ],
+            [
+              24.68749999999954,
+              "082a5e15c3f66218",
+              "visible full text conservative"
+            ]
+          ]
+        },
+        "after": {
+          "component_id": "a2dbea1e3d8922a3",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 22,
+            "visible full text conservative": 81,
+            "wire": 115,
+            "module/graphic": 7,
+            "pin NC marker": 21
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "32a72199ed666a40",
+              "module/graphic"
+            ],
+            [
+              9.499999999999545,
+              "ad2612090000032b",
+              "wire"
+            ],
+            [
+              9.999999999999545,
+              "ad2612090000032a",
+              "wire"
+            ],
+            [
+              19.20248295305827,
+              "91f0b85790407e0a",
+              "visible full text conservative"
+            ],
+            [
+              20.0,
+              "532a1d001ea1f28e",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "5b0b5f6038243d22",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "67a0f8ea7185a255",
+              "module/graphic"
+            ],
+            [
+              24.499999999999545,
+              "a880a1ea420ff602",
+              "symbol full BBOX"
+            ]
+          ]
+        },
+        "source_binding": true,
+        "components": 14
+      },
+      "A3": {
+        "before": {
+          "component_id": "88d2a00cbb01df2f",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 61,
+            "visible full text conservative": 117,
+            "pin NC marker": 6,
+            "module/graphic": 8,
+            "wire": 208
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "9dfeb3e2d8bd4199",
+              "module/graphic"
+            ],
+            [
+              9.499999999999545,
+              "d7d529eda17cc62f",
+              "symbol full BBOX"
+            ],
+            [
+              9.687499999999545,
+              "358aa9edd1ef8679",
+              "visible full text conservative"
+            ],
+            [
+              19.0,
+              "c005d9460a5e4579",
+              "visible full text conservative"
+            ],
+            [
+              19.499999999999545,
+              "tb261209000006e6",
+              "wire"
+            ],
+            [
+              19.999999999999545,
+              "tb261209000006e5",
+              "wire"
+            ],
+            [
+              20.0,
+              "1cd1f4a5fe58a85f",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "2296d10b0f785e22",
+              "module/graphic"
+            ]
+          ]
+        },
+        "after": {
+          "component_id": "88d2a00cbb01df2f",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 61,
+            "visible full text conservative": 117,
+            "pin NC marker": 6,
+            "module/graphic": 8,
+            "wire": 194
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "9dfeb3e2d8bd4199",
+              "module/graphic"
+            ],
+            [
+              9.499999999999545,
+              "d7d529eda17cc62f",
+              "symbol full BBOX"
+            ],
+            [
+              9.687499999999545,
+              "358aa9edd1ef8679",
+              "visible full text conservative"
+            ],
+            [
+              19.0,
+              "c005d9460a5e4579",
+              "visible full text conservative"
+            ],
+            [
+              19.499999999999545,
+              "ad261209000006eb",
+              "wire"
+            ],
+            [
+              19.999999999999545,
+              "ad261209000006ea",
+              "wire"
+            ],
+            [
+              20.0,
+              "1cd1f4a5fe58a85f",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "2296d10b0f785e22",
+              "module/graphic"
+            ]
+          ]
+        },
+        "source_binding": true,
+        "components": 43
+      },
+      "A4": {
+        "before": {
+          "component_id": "eff9cd775e5982ee",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 24,
+            "visible full text conservative": 64,
+            "pin NC marker": 4,
+            "module/graphic": 6,
+            "wire": 135
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "7918cb42601fbbb6",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "697edb62494343a7",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "7ba85586aba0a881",
+              "module/graphic"
+            ],
+            [
+              29.500000000000004,
+              "ad2612090000041b",
+              "wire"
+            ],
+            [
+              30.0,
+              "ad2612090000041a",
+              "wire"
+            ],
+            [
+              30.500000000000004,
+              "15bf7eb195a623eb",
+              "symbol full BBOX"
+            ],
+            [
+              30.875,
+              "29e9fec9a993a3be",
+              "visible full text conservative"
+            ],
+            [
+              34.0,
+              "6c2d72f448a13520",
+              "visible full text conservative"
+            ]
+          ]
+        },
+        "after": {
+          "component_id": "eff9cd775e5982ee",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 24,
+            "visible full text conservative": 64,
+            "pin NC marker": 4,
+            "module/graphic": 6,
+            "wire": 131
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "7918cb42601fbbb6",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "697edb62494343a7",
+              "module/graphic"
+            ],
+            [
+              20.0,
+              "7ba85586aba0a881",
+              "module/graphic"
+            ],
+            [
+              29.500000000000004,
+              "ad2612090000041b",
+              "wire"
+            ],
+            [
+              30.0,
+              "ad2612090000041a",
+              "wire"
+            ],
+            [
+              30.875,
+              "29e9fec9a993a3be",
+              "visible full text conservative"
+            ],
+            [
+              39.5,
+              "ad26120900000424",
+              "wire"
+            ],
+            [
+              39.5,
+              "ad26120900000425",
+              "wire"
+            ]
+          ]
+        },
+        "source_binding": true,
+        "components": 18
+      },
+      "B1": {
+        "before": {
+          "component_id": "e44c2ba2062be2cb",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 34,
+            "visible full text conservative": 96,
+            "wire": 153,
+            "pin NC marker": 6,
+            "module/graphic": 7
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "7ffde6075e402cde",
+              "module/graphic"
+            ],
+            [
+              5.5,
+              "936b842b4fa7bf53",
+              "visible full text conservative"
+            ],
+            [
+              20.0,
+              "edf209bfd1a4b476",
+              "module/graphic"
+            ],
+            [
+              30.500000000000004,
+              "e9e43466537b60db",
+              "symbol full BBOX"
+            ],
+            [
+              34.0,
+              "a563039470c27a40",
+              "visible full text conservative"
+            ],
+            [
+              39.49999999999954,
+              "d9f4afb78e9f7629",
+              "module/graphic"
+            ],
+            [
+              49.49999999999999,
+              "ad261209000006f6",
+              "wire"
+            ],
+            [
+              50.0,
+              "ad261209000006f5",
+              "wire"
+            ]
+          ]
+        },
+        "after": {
+          "component_id": "e44c2ba2062be2cb",
+          "symbol": "bfa18dc5a491bc32",
+          "transform": {
+            "partId": "pid8a0e77bacb214e",
+            "x": 0,
+            "y": 0,
+            "rotation": 0,
+            "isMirror": false,
+            "attrs": {
+              "Footprints": "[]",
+              "Devices": "[]",
+              "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+              "FootprintName": null
+            },
+            "zIndex": 0
+          },
+          "full_region": [
+            459.99999999999955,
+            7,
+            1160,
+            190
+          ],
+          "table_region": [
+            460,
+            10,
+            1160,
+            190
+          ],
+          "checked": {
+            "symbol full BBOX": 24,
+            "visible full text conservative": 71,
+            "wire": 115,
+            "pin NC marker": 6,
+            "module/graphic": 7
+          },
+          "intrusions": [],
+          "unsupported": [],
+          "closest": [
+            [
+              4.499999999999545,
+              "7ffde6075e402cde",
+              "module/graphic"
+            ],
+            [
+              5.5,
+              "936b842b4fa7bf53",
+              "visible full text conservative"
+            ],
+            [
+              20.0,
+              "edf209bfd1a4b476",
+              "module/graphic"
+            ],
+            [
+              30.500000000000004,
+              "e9e43466537b60db",
+              "symbol full BBOX"
+            ],
+            [
+              34.0,
+              "a563039470c27a40",
+              "visible full text conservative"
+            ],
+            [
+              39.49999999999954,
+              "d9f4afb78e9f7629",
+              "module/graphic"
+            ],
+            [
+              49.49999999999999,
+              "ad261209000006f6",
+              "wire"
+            ],
+            [
+              50.0,
+              "ad261209000006f5",
+              "wire"
+            ]
+          ]
+        },
+        "source_binding": true,
+        "components": 16
+      }
+    },
+    "pcbs": {
+      "A-采集主板": {
+        "unchanged": true,
+        "sha256": "19d74c6b6c72578bbe9e7e2aa225511b9386bf21599baa03bef795f4edddf372"
+      },
+      "B-显示按键板": {
+        "unchanged": true,
+        "sha256": "19d74c6b6c72578bbe9e7e2aa225511b9386bf21599baa03bef795f4edddf372"
+      }
+    },
+    "released": false,
+    "scope": "title block correction; full electrical acceptance remains open",
+    "project_sha256": "45e921b21463d15489f5765faec46634337cc990e1db877336019c4b97184907"
+  },
+  "project": "4c93eb24225c4d2e8bac8be3b1312dd4",
+  "released": false,
+  "images": [
+    {
+      "name": "B1-lcd.png",
+      "sha256": "befbdefe6d2c7dce058cc0af2dcb4b6ff2ab0dbf7c16d1947839932c6748ffee"
+    },
+    {
+      "name": "A2-usb.png",
+      "sha256": "514ac3f73931b86f10aada2e41782507e766a30667cffdb5438995c4dda0e224"
+    },
+    {
+      "name": "A1-main-lower.png",
+      "sha256": "5a5c5152553659b88d3e801d520ddf525db7f6b671bd455f06bab6cdba47690a"
+    },
+    {
+      "name": "A2-ram-bends.png",
+      "sha256": "093beb4c435eab284afe2a790b730a5119f6b628ec2fd9dbd236c707d41ba84d"
+    },
+    {
+      "name": "A2-flash-bends.png",
+      "sha256": "96c6ea189d66a80c700173191973d74715432cb239779e802e9970563d1e2689"
+    },
+    {
+      "name": "A3-usb-detect-bends.png",
+      "sha256": "990dd1b078b81a0cfe3f9ba28775b9c0cf4f22fac1d6e448f9a19114f3f062e0"
+    },
+    {
+      "name": "A3-battery-bends.png",
+      "sha256": "ca3df588a18d375d652d6c7c14fbae685600973e108fb0e72f2609ae13d2d60f"
+    },
+    {
+      "name": "A3-analog-ldo-bends.png",
+      "sha256": "33c8c98472d2a21619b0a58d6d3dd9d8f45ce601b1e6011e97ed5b54ddd28751"
+    },
+    {
+      "name": "A4-voltage1-bends.png",
+      "sha256": "664986e581c10d3c543d8ce959703b5309e65d2a3f53791f78c6f5738758ea6d"
+    }
+  ],
+  "full_skill_check_complete": false,
+  "VIS-01_outstanding": [
+    "A1启动标题居中需重排",
+    "A4 I2注释及整体留白需复核"
+  ]
+}

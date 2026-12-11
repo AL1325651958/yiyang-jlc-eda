@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-10 Asia/Shanghai",
+  "project_sha256": "1e4e6625da307adee4fc903387bbd44fe20df24e2ce1408ea9efcbc450585cde",
+  "metrics": {
+    "R92": {
+      "before": {
+        "upper": [
+          {
+            "xy": [
+              1030,
+              640
+            ],
+            "degree_including_dedicated_flag": 3
+          },
+          {
+            "xy": [
+              1030,
+              665
+            ],
+            "degree_including_dedicated_flag": 3
+          }
+        ],
+        "lower": [
+          {
+            "xy": [
+              1125,
+              560
+            ],
+            "degree_including_dedicated_flag": 3
+          },
+          {
+            "xy": [
+              1105,
+              560
+            ],
+            "degree_including_dedicated_flag": 3
+          }
+        ]
+      },
+      "after": {
+        "upper": [
+          {
+            "xy": [
+              1030,
+              665
+            ],
+            "degree_including_dedicated_flag": 4
+          }
+        ],
+        "lower": [
+          {
+            "xy": [
+              1105,
+              550
+            ],
+            "degree_including_dedicated_flag": 4
+          }
+        ]
+      }
+    },
+    "R95": {
+      "before": {
+        "upper": [
+          {
+            "xy": [
+              1030,
+              340
+            ],
+            "degree_including_dedicated_flag": 3
+          },
+          {
+            "xy": [
+              1030,
+              365
+            ],
+            "degree_including_dedicated_flag": 3
+          }
+        ],
+        "lower": [
+          {
+            "xy": [
+              1125,
+              260
+            ],
+            "degree_including_dedicated_flag": 3
+          },
+          {
+            "xy": [
+              1105,
+              260
+            ],
+            "degree_including_dedicated_flag": 3
+          }
+        ]
+      },
+      "after": {
+        "upper": [
+          {
+            "xy": [
+              1030,
+              365
+            ],
+            "degree_including_dedicated_flag": 4
+          }
+        ],
+        "lower": [
+          {
+            "xy": [
+              1105,
+              250
+            ],
+            "degree_including_dedicated_flag": 4
+          }
+        ]
+      }
+    },
+    "R112": {
+      "before": {
+        "LCD_EN_GND_crossings": [
+          [
+            145,
+            310
+          ]
+        ]
+      },
+      "after": {
+        "LCD_EN_GND_crossings": []
+      }
+    }
+  },
+  "local_evidence_directory": "F:\\Code\\EDA_AI\\LogicAnalyzer\\junctions-2026-12-10\\evidence-junctions",
+  "images": [
+    {
+      "file": "A3-R69-C68.png",
+      "sha256": "491d86ad1c5287bdace836813a137204aa6ba26d9857d698c35db1ecaa6cc29c"
+    },
+    {
+      "file": "A4-R92.png",
+      "sha256": "30961d07bc6e400bbec943170054cc6c4b05de39ff761b0d2e89acd84c238507"
+    },
+    {
+      "file": "A4-R95.png",
+      "sha256": "61e184526be4141dd6d00ab8a9926a5e6e4151daa34135e3edca07afa9b18184"
+    },
+    {
+      "file": "B1-R112.png",
+      "sha256": "29cae8e95337e05bff33d9df8b3ebecaae8b559244bacd808b674ef2c01219b5"
+    },
+    {
+      "file": "rejected-module-boundary.png",
+      "sha256": "908e2e92d45137c0861a86046b2f1486ab3661e727ef24d930ba2a2ef5411863"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "A1": {
+    "checked_geometry": {
+      "RECT": 6,
+      "POLY": 154,
+      "CIRCLE": 1,
+      "ELLIPSE": 1
+    },
+    "pin_transform_mismatches": [],
+    "unsupported": [],
+    "candidates": []
+  },
+  "A2": {
+    "checked_geometry": {
+      "RECT": 11,
+      "ELLIPSE": 3,
+      "CIRCLE": 1,
+      "POLY": 84
+    },
+    "pin_transform_mismatches": [],
+    "unsupported": [],
+    "candidates": []
+  },
+  "A3": {
+    "checked_geometry": {
+      "POLY": 247,
+      "RECT": 19,
+      "ELLIPSE": 5,
+      "ARC": 4
+    },
+    "pin_transform_mismatches": [],
+    "unsupported": [
+      [
+        "Q64",
+        "mirror requires explicit transform review",
+        true
+      ],
+      [
+        "U62",
+        "mirror requires explicit transform review",
+        true
+      ]
+    ],
+    "candidates": []
+  },
+  "A4": {
+    "checked_geometry": {
+      "RECT": 12,
+      "CIRCLE": 2,
+      "POLY": 78
+    },
+    "pin_transform_mismatches": [],
+    "unsupported": [
+      [
+        "J6",
+        "mirror requires explicit transform review",
+        true
+      ],
+      [
+        "J7",
+        "mirror requires explicit transform review",
+        true
+      ]
+    ],
+    "candidates": []
+  },
+  "B1": {
+    "checked_geometry": {
+      "RECT": 7,
+      "CIRCLE": 2,
+      "ELLIPSE": 9,
+      "POLY": 124
+    },
+    "pin_transform_mismatches": [],
+    "unsupported": [],
+    "candidates": []
+  }
+}

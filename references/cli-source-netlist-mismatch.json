@@ -1,0 +1,87 @@
+{
+  "kind": "observed_failure_not_replay_instructions",
+  "date": "2026-12-09",
+  "cli_version": "4.1.97.04b092ac",
+  "page": "A3-电池与电源",
+  "source_read": {
+    "designator": "U62",
+    "part": "TPS63031DSKR",
+    "pin_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "sha256": "a9de941021f46e778c514a79f979c4527910741234574d165b848b04670b05c4"
+  },
+  "native_read": {
+    "sha256": "feeaa9fcf4ba4e86ea82a0cfc576d960cc726b41b44a2e224a11316e6d033c7f",
+    "missing_from_native_but_present_in_source": [
+      "C64",
+      "C65",
+      "C66",
+      "C67",
+      "L61",
+      "U62"
+    ],
+    "present_in_native_but_absent_from_source": {
+      "U64": "AMS1117-3.3",
+      "C72": "TAJB226K016RNJ"
+    }
+  },
+  "rollback_report": {
+    "outer_ok": true,
+    "business_ok": false,
+    "rollback": true,
+    "saved": true
+  },
+  "tests_after_rollback": [
+    {
+      "evidence": "consistency-read.json",
+      "result": "failed"
+    },
+    {
+      "evidence": "consistency-after-reopen.json",
+      "result": "failed"
+    },
+    {
+      "evidence": "source-noop-probe.json",
+      "result": "failed",
+      "circuit_primitives_unchanged": true
+    }
+  ],
+  "root_cause": "unconfirmed: observed source/native disagreement, not proof of a specific cache mechanism",
+  "acceptance_at_failure": {
+    "data_consistency": "未核实/冲突已确认",
+    "check_complete": false,
+    "release": false,
+    "pcb_sync": "forbidden until consistency and all other gates pass"
+  },
+  "subsequent_final_recheck": {
+    "evidence": [
+      "final-consistency.json",
+      "final-five-pages.json",
+      "five-page-consistency-results.json",
+      "source-fidelity-results.json"
+    ],
+    "source_native_instance_part_pin_sets_equal": true,
+    "components": 147,
+    "pins": 589,
+    "net_delta_vs_historical_snapshot": [],
+    "native_erc": {
+      "pages": 5,
+      "errors_per_page": 0
+    },
+    "source_primitive_delta": false,
+    "recovery_trigger": "unconfirmed; no further circuit writes; no claim of a guaranteed refresh recipe",
+    "check_complete": false,
+    "release": false
+  }
+}

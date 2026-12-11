@@ -1,0 +1,98 @@
+{
+  "not_replayable": true,
+  "before_record": "final-read-v8.json / B1",
+  "after_record": "final-read-v14.json / B1",
+  "erc_before": [
+    {
+      "type": "warn",
+      "rule": "CHECKFLOATPIN",
+      "primitives": [
+        {
+          "primitiveId": "7b2b87a451615e86-e4",
+          "sheet": "fea066412c127dde",
+          "designator": "C102",
+          "name": "1"
+        }
+      ]
+    }
+  ],
+  "erc_after": [],
+  "repaired_pin_differences": [
+    {
+      "pin": "C102.1",
+      "bad": "",
+      "final": "3V3"
+    },
+    {
+      "pin": "R103.1",
+      "bad": "KEY1_N",
+      "final": "3V3"
+    },
+    {
+      "pin": "R103.2",
+      "bad": "3V3",
+      "final": "KEY1_N"
+    },
+    {
+      "pin": "R104.1",
+      "bad": "KEY2_N",
+      "final": "3V3"
+    },
+    {
+      "pin": "R104.2",
+      "bad": "3V3",
+      "final": "KEY2_N"
+    },
+    {
+      "pin": "R105.1",
+      "bad": "KEY3_N",
+      "final": "3V3"
+    },
+    {
+      "pin": "R105.2",
+      "bad": "3V3",
+      "final": "KEY3_N"
+    },
+    {
+      "pin": "R106.1",
+      "bad": "KEY4_N",
+      "final": "3V3"
+    },
+    {
+      "pin": "R106.2",
+      "bad": "3V3",
+      "final": "KEY4_N"
+    }
+  ],
+  "c102_missing_vertex": {
+    "pin": [
+      1080,
+      560
+    ],
+    "bad_long_segment": [
+      1115,
+      560,
+      720,
+      560
+    ],
+    "requirement": "Explicit segment endpoint/junction at actual pin; geometric point-on-line alone did not prove native connectivity."
+  },
+  "partial_write_examples": [
+    {
+      "record": "final-fix-A3-v12.json",
+      "outer_ok": true,
+      "inner_ok": false,
+      "wrote": true,
+      "error": "Error: Source readback differs ad261209000006e0",
+      "rule": "Do not replay. Independently read back before deciding next action."
+    },
+    {
+      "record": "final-fix-B1-v9.json",
+      "outer_ok": true,
+      "inner_ok": false,
+      "wrote": true,
+      "error": "Error: Source readback differs 71e3e4c61d4a59ed",
+      "rule": "Do not replay. Independently read back before deciding next action."
+    }
+  ]
+}

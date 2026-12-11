@@ -1,0 +1,67 @@
+{
+  "project": "4c93eb24225c4d2e8bac8be3b1312dd4",
+  "pages": {
+    "A1": {
+      "erc_count": 0,
+      "component_count": 95,
+      "component_ref_diff": [],
+      "component_signature_diff": {},
+      "pin_net_diff": {},
+      "unconnected_non_nc": [],
+      "wire_count": 142,
+      "cross_net_collinear_overlap_candidates": [],
+      "source_sha256": "140823f68542c30054f738dd5f9f67b9ff5749982241177cbd2955e49b8c0ef0"
+    },
+    "A2": {
+      "erc_count": 0,
+      "component_count": 95,
+      "component_ref_diff": [],
+      "component_signature_diff": {},
+      "pin_net_diff": {},
+      "unconnected_non_nc": [],
+      "wire_count": 101,
+      "cross_net_collinear_overlap_candidates": [],
+      "source_sha256": "c7a82debfe13e9e0e80eecb67691946a9ae80cb214a765c029783e167f8747a6"
+    },
+    "A3": {
+      "erc_count": 0,
+      "component_count": 95,
+      "component_ref_diff": [],
+      "component_signature_diff": {},
+      "pin_net_diff": {},
+      "unconnected_non_nc": [],
+      "wire_count": 125,
+      "cross_net_collinear_overlap_candidates": [],
+      "source_sha256": "a9bf170b4ccdfa064de3304266d7eb4f0f8a33ac1e2889ac0b38aa76e81e78f8"
+    },
+    "A4": {
+      "erc_count": 0,
+      "component_count": 95,
+      "component_ref_diff": [],
+      "component_signature_diff": {},
+      "pin_net_diff": {},
+      "unconnected_non_nc": [],
+      "wire_count": 87,
+      "cross_net_collinear_overlap_candidates": [],
+      "source_sha256": "e0ca33893f3bff1d56e2118bb6cea134b2bf34863013d5c7befd4db876d36600"
+    },
+    "B1": {
+      "erc_count": 0,
+      "component_count": 16,
+      "component_ref_diff": [],
+      "component_signature_diff": {},
+      "pin_net_diff": {},
+      "unconnected_non_nc": [],
+      "wire_count": 92,
+      "cross_net_collinear_overlap_candidates": [],
+      "source_sha256": "a63df69afe5f04ba0330f7e11bf3951e526c495904707eca947016265d2c5326"
+    }
+  },
+  "overall": {
+    "pin_net_difference_count": 0,
+    "unconnected_non_nc_count": 0,
+    "cross_net_collinear_overlap_candidate_count": 0,
+    "erc_count": 0,
+    "baseline_note": "Comparison is against continuation-start-read; wire primitive IDs may change after repair."
+  }
+}

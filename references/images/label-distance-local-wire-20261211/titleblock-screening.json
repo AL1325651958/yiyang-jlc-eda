@@ -1,0 +1,407 @@
+{
+  "A1": {
+    "component_id": "fe2423d4a61ac61b",
+    "symbol": "bfa18dc5a491bc32",
+    "transform": {
+      "partId": "pid8a0e77bacb214e",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isMirror": false,
+      "attrs": {
+        "Footprints": "[]",
+        "Devices": "[]",
+        "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+        "FootprintName": null
+      },
+      "zIndex": 0
+    },
+    "full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "table_region": [
+      460,
+      10,
+      1160,
+      190
+    ],
+    "checked": {
+      "symbol full BBOX": 51,
+      "visible full text conservative": 148,
+      "pin NC marker": 103,
+      "module/graphic": 8,
+      "wire": 142
+    },
+    "intrusions": [],
+    "unsupported": [],
+    "closest": [
+      [
+        4.499999999999545,
+        "4a642174b654eef0",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "06b70668a308fbe8",
+        "module/graphic"
+      ],
+      [
+        20.4999999999999,
+        "944c36c112e02f37",
+        "module/graphic"
+      ],
+      [
+        41.31907096002961,
+        "f72f03e69e5c6ae4",
+        "visible full text conservative"
+      ],
+      [
+        44.5,
+        "44509e7229eed0af",
+        "module/graphic"
+      ],
+      [
+        54.999999999999545,
+        "9c3b91e0388e2628",
+        "symbol full BBOX"
+      ],
+      [
+        59.99999999999954,
+        "5c7b14b19b8e9dbe",
+        "pin NC marker"
+      ],
+      [
+        65.0,
+        "7b8fd493a9d150d7",
+        "symbol full BBOX"
+      ]
+    ]
+  },
+  "A2": {
+    "component_id": "a2dbea1e3d8922a3",
+    "symbol": "bfa18dc5a491bc32",
+    "transform": {
+      "partId": "pid8a0e77bacb214e",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isMirror": false,
+      "attrs": {
+        "Footprints": "[]",
+        "Devices": "[]",
+        "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+        "FootprintName": null
+      },
+      "zIndex": 0
+    },
+    "full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "table_region": [
+      460,
+      10,
+      1160,
+      190
+    ],
+    "checked": {
+      "symbol full BBOX": 36,
+      "visible full text conservative": 95,
+      "wire": 101,
+      "module/graphic": 7,
+      "pin NC marker": 21
+    },
+    "intrusions": [],
+    "unsupported": [],
+    "closest": [
+      [
+        4.499999999999545,
+        "32a72199ed666a40",
+        "module/graphic"
+      ],
+      [
+        19.0,
+        "ad261209000003b4",
+        "visible full text conservative"
+      ],
+      [
+        19.20248295305827,
+        "91f0b85790407e0a",
+        "visible full text conservative"
+      ],
+      [
+        20.0,
+        "532a1d001ea1f28e",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "5b0b5f6038243d22",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "67a0f8ea7185a255",
+        "module/graphic"
+      ],
+      [
+        24.499999999999545,
+        "a880a1ea420ff602",
+        "symbol full BBOX"
+      ],
+      [
+        24.68749999999954,
+        "082a5e15c3f66218",
+        "visible full text conservative"
+      ]
+    ]
+  },
+  "A3": {
+    "component_id": "88d2a00cbb01df2f",
+    "symbol": "bfa18dc5a491bc32",
+    "transform": {
+      "partId": "pid8a0e77bacb214e",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isMirror": false,
+      "attrs": {
+        "Footprints": "[]",
+        "Devices": "[]",
+        "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+        "FootprintName": null
+      },
+      "zIndex": 0
+    },
+    "full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "table_region": [
+      460,
+      10,
+      1160,
+      190
+    ],
+    "checked": {
+      "symbol full BBOX": 85,
+      "visible full text conservative": 134,
+      "pin NC marker": 6,
+      "module/graphic": 8,
+      "wire": 125
+    },
+    "intrusions": [],
+    "unsupported": [],
+    "closest": [
+      [
+        4.499999999999545,
+        "9dfeb3e2d8bd4199",
+        "module/graphic"
+      ],
+      [
+        19.0,
+        "587ce4e202c27946",
+        "visible full text conservative"
+      ],
+      [
+        19.0,
+        "c005d9460a5e4579",
+        "visible full text conservative"
+      ],
+      [
+        20.0,
+        "1cd1f4a5fe58a85f",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "2296d10b0f785e22",
+        "module/graphic"
+      ],
+      [
+        30.500000000000004,
+        "79f1a295ad6f3012",
+        "symbol full BBOX"
+      ],
+      [
+        75.0,
+        "7c23f9b7f648b04d",
+        "pin NC marker"
+      ],
+      [
+        104.5,
+        "cddb5bf387b94f5e",
+        "symbol full BBOX"
+      ]
+    ]
+  },
+  "A4": {
+    "component_id": "eff9cd775e5982ee",
+    "symbol": "bfa18dc5a491bc32",
+    "transform": {
+      "partId": "pid8a0e77bacb214e",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isMirror": false,
+      "attrs": {
+        "Footprints": "[]",
+        "Devices": "[]",
+        "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+        "FootprintName": null
+      },
+      "zIndex": 0
+    },
+    "full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "table_region": [
+      460,
+      10,
+      1160,
+      190
+    ],
+    "checked": {
+      "symbol full BBOX": 37,
+      "visible full text conservative": 80,
+      "pin NC marker": 4,
+      "module/graphic": 6,
+      "wire": 87
+    },
+    "intrusions": [],
+    "unsupported": [],
+    "closest": [
+      [
+        4.499999999999545,
+        "7918cb42601fbbb6",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "697edb62494343a7",
+        "module/graphic"
+      ],
+      [
+        20.0,
+        "7ba85586aba0a881",
+        "module/graphic"
+      ],
+      [
+        24.000000000000004,
+        "6c2d72f448a13520",
+        "visible full text conservative"
+      ],
+      [
+        30.875,
+        "29e9fec9a993a3be",
+        "visible full text conservative"
+      ],
+      [
+        40.5,
+        "15bf7eb195a623eb",
+        "symbol full BBOX"
+      ],
+      [
+        59.50000000000001,
+        "ad26120900000438",
+        "wire"
+      ],
+      [
+        60.0,
+        "ad26120900000437",
+        "wire"
+      ]
+    ]
+  },
+  "B1": {
+    "component_id": "e44c2ba2062be2cb",
+    "symbol": "bfa18dc5a491bc32",
+    "transform": {
+      "partId": "pid8a0e77bacb214e",
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isMirror": false,
+      "attrs": {
+        "Footprints": "[]",
+        "Devices": "[]",
+        "DeviceName": "{\"uuid\":\"34ff64c319d3c3ae\",\"name\":\"Drawing-Symbol_A4\",\"source\":\"\"}",
+        "FootprintName": null
+      },
+      "zIndex": 0
+    },
+    "full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "table_region": [
+      460,
+      10,
+      1160,
+      190
+    ],
+    "checked": {
+      "symbol full BBOX": 39,
+      "visible full text conservative": 82,
+      "wire": 92,
+      "pin NC marker": 6,
+      "module/graphic": 7
+    },
+    "intrusions": [],
+    "unsupported": [],
+    "closest": [
+      [
+        4.499999999999545,
+        "7ffde6075e402cde",
+        "module/graphic"
+      ],
+      [
+        5.5,
+        "936b842b4fa7bf53",
+        "visible full text conservative"
+      ],
+      [
+        20.0,
+        "edf209bfd1a4b476",
+        "module/graphic"
+      ],
+      [
+        30.500000000000004,
+        "e9e43466537b60db",
+        "symbol full BBOX"
+      ],
+      [
+        34.0,
+        "a563039470c27a40",
+        "visible full text conservative"
+      ],
+      [
+        39.49999999999954,
+        "d9f4afb78e9f7629",
+        "module/graphic"
+      ],
+      [
+        49.49999999999999,
+        "ad261209000006f6",
+        "wire"
+      ],
+      [
+        50.0,
+        "ad261209000006f5",
+        "wire"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-09 Asia/Shanghai",
+  "project": "4c93eb24225c4d2e8bac8be3b1312dd4",
+  "released": false,
+  "scope": "SCH-04 titleblock correction; not production release",
+  "project_sha256": "71803e69625286a381d71f35130835db7dc487a3ee73e58f8f1b4c8d3c1e17db",
+  "B1": {
+    "uuid": "fea066412c127dde",
+    "showTitleBlock_before": true,
+    "showTitleBlock_after": true,
+    "full_source_sha256": {
+      "before": "16c615aff41858a0eb943d01ea3889a6eb021c33307954746d77b175d757e763",
+      "after": "e4cf34426f4eac2d1dea63e3167b80c4f4257d83d8f390d9091c3e2ed905b31e"
+    },
+    "raw_png": {
+      "before": {
+        "file": "B1-before-native.png",
+        "size": [
+          1191,
+          866
+        ],
+        "sha256": "348b8e9fa9aba1a373b68d4daf5ee03d4606593c36dcec7740d39dc6a59dcc87",
+        "white_composite": "B1-before-native-white.png"
+      },
+      "after": {
+        "file": "B1-after-native.png",
+        "size": [
+          3573,
+          2603
+        ],
+        "sha256": "3e8471734c8eaf603ef446b9901b33d7b20f8c725084e12d2ae6cc085f1d6968",
+        "white_composite": "B1-after-native-white.png"
+      }
+    },
+    "crops": {
+      "titleblock": {
+        "region_api_xy": [
+          420,
+          0,
+          1170,
+          340
+        ],
+        "scale_pixels_per_unit": 1,
+        "comparison": "B1-titleblock-comparison.png",
+        "sha256": "a1cb9ffe87485fc1e85c0f450b1ec3559457a76d8b08e48a9955cba5989790a5",
+        "before_crop": "B1-titleblock-before.png",
+        "after_crop": "B1-titleblock-after.png"
+      },
+      "lower": {
+        "region_api_xy": [
+          0,
+          0,
+          1170,
+          340
+        ],
+        "scale_pixels_per_unit": 1,
+        "comparison": "B1-lower-comparison.png",
+        "sha256": "aa6f3fd468bb83db5573b96ec104f9f1d6040d9c910aff9cb4214f28783a4635",
+        "before_crop": "B1-lower-before.png",
+        "after_crop": "B1-lower-after.png"
+      },
+      "full": {
+        "region_api_xy": [
+          0,
+          0,
+          1170,
+          825
+        ],
+        "scale_pixels_per_unit": 1,
+        "comparison": "B1-full-comparison.png",
+        "sha256": "069ad895e057653c45b27a264c5fa979675e0828cc45f47e2aeb5b03e2c583b9",
+        "before_crop": "B1-full-before.png",
+        "after_crop": "B1-full-after.png"
+      }
+    },
+    "table_full_region": [
+      459.99999999999955,
+      7,
+      1160,
+      190
+    ],
+    "after_intrusion_candidates": 0,
+    "before_geometric_candidates_not_all_visually_confirmed": 9
+  },
+  "full_evidence_local_path": "F:\\Code\\EDA_AI\\LogicAnalyzer\\titleblock-2026-12-09\\evidence-titleblock\\comparisons",
+  "portable_images": {
+    "B1-after.png": "73745d8642679c2bb6af7533f3d0c8f2d93fcdca926babc09cb6a7fa0ceed3b9",
+    "B1-before.png": "377e6ec905fbf220db91a6416d40dcdcc8d0acc5b27092753d5fe437d33e7764",
+    "B1-comparison.png": "a1cb9ffe87485fc1e85c0f450b1ec3559457a76d8b08e48a9955cba5989790a5"
+  },
+  "table_component_id": "e44c2ba2062be2cb",
+  "table_library_symbol": "bfa18dc5a491bc32",
+  "table_transform": {
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "mirror": false
+  },
+  "actual_bad_wire_api_xy": [
+    [
+      810,
+      170
+    ],
+    [
+      895,
+      170
+    ]
+  ],
+  "actual_bad_module_border_y": 120,
+  "actual_bad_title_anchor": [
+    585,
+    64
+  ],
+  "after_titleblock_intrusions_by_page": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 0,
+    "A4": 0,
+    "B1": 0
+  },
+  "origin_registration": "PNG render origins calibrated from native outer A4 border: before pixel centers x=10.5 at x=0, y=10.5 at y=825; after x=31.5, y=34.5. Uniform 3x; after extra 3px top offset. Crops use this registration, not stretching differently sized pages.",
+  "limitation": "Complete CLI snapshots are in the local evidence folder, not portable skill; examples do not prove full electrical release."
+}

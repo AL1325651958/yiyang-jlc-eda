@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-09",
+  "source": "actual EasyEDA Pro CLI readback and explicit coordinate edits",
+  "page": "B1-显示与按键",
+  "module": "四键与板间接口 / 四组按键上拉",
+  "coordinate_system": "schematic API units; y-up",
+  "rule": "SCH-03",
+  "status": "local-repair-only; whole-project-unreleased",
+  "cases": [
+    {
+      "resistor": "R103",
+      "switch": "SW101",
+      "net": "KEY1_N",
+      "before": {
+        "center": [
+          845,
+          690
+        ],
+        "rotation": 0,
+        "segments": [
+          [
+            710,
+            710,
+            700,
+            710
+          ],
+          [
+            700,
+            710,
+            700,
+            730
+          ],
+          [
+            700,
+            730,
+            760,
+            730
+          ],
+          [
+            760,
+            730,
+            760,
+            710
+          ],
+          [
+            760,
+            710,
+            750,
+            710
+          ],
+          [
+            760,
+            730,
+            880,
+            730
+          ],
+          [
+            880,
+            730,
+            880,
+            690
+          ],
+          [
+            880,
+            690,
+            865,
+            690
+          ]
+        ],
+        "wire_length": 295,
+        "resistor_branch_segments": [
+          [
+            760,
+            730,
+            880,
+            730
+          ],
+          [
+            880,
+            730,
+            880,
+            690
+          ],
+          [
+            880,
+            690,
+            865,
+            690
+          ]
+        ],
+        "branch_length": 175,
+        "branch_bends": 2
+      },
+      "after": {
+        "center": [
+          835,
+          730
+        ],
+        "rotation": 180,
+        "segments": [
+          [
+            710,
+            710,
+            700,
+            710
+          ],
+          [
+            700,
+            710,
+            700,
+            730
+          ],
+          [
+            700,
+            730,
+            760,
+            730
+          ],
+          [
+            760,
+            730,
+            760,
+            710
+          ],
+          [
+            760,
+            710,
+            750,
+            710
+          ],
+          [
+            760,
+            730,
+            815,
+            730
+          ]
+        ],
+        "wire_length": 175,
+        "resistor_branch_segments": [
+          [
+            760,
+            730,
+            815,
+            730
+          ]
+        ],
+        "branch_length": 55,
+        "branch_bends": 0
+      },
+      "local_key_connected": true,
+      "local_ground_connected": true
+    },
+    {
+      "resistor": "R104",
+      "switch": "SW102",
+      "net": "KEY2_N",
+      "before": {
+        "center": [
+          845,
+          615
+        ],
+        "rotation": 0,
+        "segments": [
+          [
+            710,
+            635,
+            700,
+            635
+          ],
+          [
+            700,
+            635,
+            700,
+            655
+          ],
+          [
+            700,
+            655,
+            760,
+            655
+          ],
+          [
+            760,
+            655,
+            760,
+            635
+          ],
+          [
+            760,
+            635,
+            750,
+            635
+          ],
+          [
+            760,
+            655,
+            880,
+            655
+          ],
+          [
+            880,
+            655,
+            880,
+            615
+          ],
+          [
+            880,
+            615,
+            865,
+            615
+          ]
+        ],
+        "wire_length": 295,
+        "resistor_branch_segments": [
+          [
+            760,
+            655,
+            880,
+            655
+          ],
+          [
+            880,
+            655,
+            880,
+            615
+          ],
+          [
+            880,
+            615,
+            865,
+            615
+          ]
+        ],
+        "branch_length": 175,
+        "branch_bends": 2
+      },
+      "after": {
+        "center": [
+          835,
+          655
+        ],
+        "rotation": 180,
+        "segments": [
+          [
+            710,
+            635,
+            700,
+            635
+          ],
+          [
+            700,
+            635,
+            700,
+            655
+          ],
+          [
+            700,
+            655,
+            760,
+            655
+          ],
+          [
+            760,
+            655,
+            760,
+            635
+          ],
+          [
+            760,
+            635,
+            750,
+            635
+          ],
+          [
+            760,
+            655,
+            815,
+            655
+          ]
+        ],
+        "wire_length": 175,
+        "resistor_branch_segments": [
+          [
+            760,
+            655,
+            815,
+            655
+          ]
+        ],
+        "branch_length": 55,
+        "branch_bends": 0
+      },
+      "local_key_connected": true,
+      "local_ground_connected": true
+    },
+    {
+      "resistor": "R105",
+      "switch": "SW103",
+      "net": "KEY3_N",
+      "before": {
+        "center": [
+          845,
+          540
+        ],
+        "rotation": 0,
+        "segments": [
+          [
+            710,
+            560,
+            700,
+            560
+          ],
+          [
+            700,
+            560,
+            700,
+            580
+          ],
+          [
+            700,
+            580,
+            760,
+            580
+          ],
+          [
+            760,
+            580,
+            760,
+            560
+          ],
+          [
+            760,
+            560,
+            750,
+            560
+          ],
+          [
+            760,
+            580,
+            880,
+            580
+          ],
+          [
+            880,
+            580,
+            880,
+            540
+          ],
+          [
+            880,
+            540,
+            865,
+            540
+          ]
+        ],
+        "wire_length": 295,
+        "resistor_branch_segments": [
+          [
+            760,
+            580,
+            880,
+            580
+          ],
+          [
+            880,
+            580,
+            880,
+            540
+          ],
+          [
+            880,
+            540,
+            865,
+            540
+          ]
+        ],
+        "branch_length": 175,
+        "branch_bends": 2
+      },
+      "after": {
+        "center": [
+          835,
+          580
+        ],
+        "rotation": 180,
+        "segments": [
+          [
+            710,
+            560,
+            700,
+            560
+          ],
+          [
+            700,
+            560,
+            700,
+            580
+          ],
+          [
+            700,
+            580,
+            760,
+            580
+          ],
+          [
+            760,
+            580,
+            760,
+            560
+          ],
+          [
+            760,
+            560,
+            750,
+            560
+          ],
+          [
+            760,
+            580,
+            815,
+            580
+          ]
+        ],
+        "wire_length": 175,
+        "resistor_branch_segments": [
+          [
+            760,
+            580,
+            815,
+            580
+          ]
+        ],
+        "branch_length": 55,
+        "branch_bends": 0
+      },
+      "local_key_connected": true,
+      "local_ground_connected": true
+    },
+    {
+      "resistor": "R106",
+      "switch": "SW104",
+      "net": "KEY4_N",
+      "before": {
+        "center": [
+          845,
+          465
+        ],
+        "rotation": 0,
+        "segments": [
+          [
+            710,
+            485,
+            700,
+            485
+          ],
+          [
+            700,
+            485,
+            700,
+            505
+          ],
+          [
+            700,
+            505,
+            760,
+            505
+          ],
+          [
+            760,
+            505,
+            760,
+            485
+          ],
+          [
+            760,
+            485,
+            750,
+            485
+          ],
+          [
+            760,
+            505,
+            880,
+            505
+          ],
+          [
+            880,
+            505,
+            880,
+            465
+          ],
+          [
+            880,
+            465,
+            865,
+            465
+          ]
+        ],
+        "wire_length": 295,
+        "resistor_branch_segments": [
+          [
+            760,
+            505,
+            880,
+            505
+          ],
+          [
+            880,
+            505,
+            880,
+            465
+          ],
+          [
+            880,
+            465,
+            865,
+            465
+          ]
+        ],
+        "branch_length": 175,
+        "branch_bends": 2
+      },
+      "after": {
+        "center": [
+          835,
+          505
+        ],
+        "rotation": 180,
+        "segments": [
+          [
+            710,
+            485,
+            700,
+            485
+          ],
+          [
+            700,
+            485,
+            700,
+            505
+          ],
+          [
+            700,
+            505,
+            760,
+            505
+          ],
+          [
+            760,
+            505,
+            760,
+            485
+          ],
+          [
+            760,
+            485,
+            750,
+            485
+          ],
+          [
+            760,
+            505,
+            815,
+            505
+          ]
+        ],
+        "wire_length": 175,
+        "resistor_branch_segments": [
+          [
+            760,
+            505,
+            815,
+            505
+          ]
+        ],
+        "branch_length": 55,
+        "branch_bends": 0
+      },
+      "local_key_connected": true,
+      "local_ground_connected": true
+    }
+  ],
+  "component_count": 30,
+  "pin_count": 104,
+  "pin_net_changes": [],
+  "erc": [],
+  "flags_checked": 8,
+  "flag_wire_conflicts": 0,
+  "pcb_payloads_unchanged": true,
+  "export": "LA-R103-R106-fixed-unreleased-2026-12-09.epro",
+  "sha256": "89c1ff51a2bc3b804062027f235454955259ce915e1ae26f7b1a9f6daef0381f",
+  "known_adjacent_issue": "J101 DISP_CS_N overlaps neighboring supply stroke; KEY2_N overlaps nearby GND stroke. Outside four-button repair; module/whole project not released."
+}
